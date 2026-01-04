@@ -5,10 +5,11 @@ export function Toc({ title, items }) {
     <div className="toc">
       <div>{title}</div>
       <ol>
-        {/* 
-            ここにリストを表示してください。
-            リンクのhrefは`#${id}`の形にしてください
-        */}
+        {items.map((item) => (
+          <li>
+            <a href={`#${item.id}`}> {item.title}</a>
+          </li>
+        ))}
       </ol>
     </div>
   );
