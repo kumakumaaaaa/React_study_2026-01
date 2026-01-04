@@ -5,9 +5,9 @@ export function Toc({ title, items }) {
     <div className="toc">
       <div>{title}</div>
       <ol>
-        {items.map((item) => (
-          <li>
-            <a href={`#${item.id}`}> {item.title}</a>
+        {items.map(({ id, title }) => (
+          <li key={id}>
+            <a href={`#${id}`}>{title}</a>
           </li>
         ))}
       </ol>
