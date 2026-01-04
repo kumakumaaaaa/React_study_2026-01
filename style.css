@@ -1,39 +1,60 @@
-.card {
-  box-shadow: 0 0 6px 0px #87878750;
-  border-radius: 6px;
-  padding: 18px;
-  margin: 6px 6px 12px;
-  position: relative;
-}
-
-.card-title {
-  font-size: 1.2rem;
-  font-weight: bold;
-  margin-bottom: 6px;
-}
-
-.card-body {
-  font-size: 1rem;
-}
-
-.card-meta {
+.tab {
   display: flex;
-  align-items: center;
-  gap: 6px;
-  margin: 10px 0 0;
-  color: #737373;
-  font-size: 14px;
+  flex-wrap: wrap;
+  max-width: 500px;
 }
 
-.card-new {
-  display: inline-block;
-  background: #c084fc;
-  color: #fff;
-  font-weight: 700;
-  padding: 4px 8px;
-  border-radius: 6px;
-  font-size: 12px;
+.tab-list > button {
+  position: relative;
+  flex: 1 1;
+  order: -1;
+  min-width: 70px;
+  padding: 0.7em 1em 0.5em;
+  border-radius: 0;
+  background-color: #f9f9f9;
+  color: #333;
+  border: 0;
+  font-size: 0.9em;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tab-list > button:hover {
+  opacity: 0.5;
+}
+
+.tab-panel {
+  width: 100%;
+  padding: 1.5em 1em;
+  background-color: #fff;
+}
+
+.tab button:after {
+  content: "";
   position: absolute;
-  top: 18px;
-  right: 18px;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #d3d3d3;
+  height: 1px;
+}
+
+.tab button.active {
+  background-color: #fff;
+  color: #333;
+}
+
+.tab button.active:hover {
+  opacity: 1;
+}
+
+.tab button.active:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #c084fc;
+  height: 2px;
 }

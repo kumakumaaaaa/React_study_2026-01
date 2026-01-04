@@ -1,47 +1,20 @@
-import React from "react";
+import clsx from "clsx";
+import React, { useState } from "react";
 import { createRoot } from "react-dom/client";
 
-function Card({ title, children, hasNew }) {
-  return (
-    <div className="card">
-      <div className="card-title">{title}</div>
-      <div className="card-content">{children}</div>
-      <div className="card-meta">
-        <div className="card-date">2030/01/01</div>
-        {hasNew && <span className="card-new">NEW</span>}
-      </div>
-    </div>
-  );
-}
-
 export default function App() {
+  // 👇 useStateを使って、タブの状態を管理しよう
+
   return (
-    <div>
-      {/* Fragmentを使って、タイトルに改行を追加してください */}
-      <Card
-        hasNew
-        title={
-          <>
-            Reactとは。
-            <br />
-            なぜReactを使うのか？
-          </>
-        }
-      >
-        この記事では、Reactの魅力や特徴、使い方を解説します。
-      </Card>
-      {/* Fragmentを使って、タイトルに改行を追加してください */}
-      <Card
-        title={
-          <>
-            ReactとVueの違い。
-            <br />
-            どっちを使うべき？
-          </>
-        }
-      >
-        この記事では、ReactとVueの違いについて解説します。
-      </Card>
+    <div className="tab" role="tab">
+      <div className="tab-list" role="tablist">
+        <button>タブ1</button>
+        <button>タブ2</button>
+        <button>タブ3</button>
+      </div>
+      <div className="tab-panel">ここにタブ1のコンテンツが入ります。</div>
+      <div className="tab-panel">ここにタブ2のコンテンツが入ります。</div>
+      <div className="tab-panel">ここにタブ3のコンテンツが入ります。</div>
     </div>
   );
 }
