@@ -18,11 +18,28 @@ export default function App() {
   return (
     <div>
       {/* Fragmentを使って、タイトルに改行を追加してください */}
-      <Card hasNew title="Reactとは。なぜReactを使うのか？">
+      <Card
+        hasNew
+        title={
+          <>
+            Reactとは。
+            <br />
+            なぜReactを使うのか？
+          </>
+        }
+      >
         この記事では、Reactの魅力や特徴、使い方を解説します。
       </Card>
       {/* Fragmentを使って、タイトルに改行を追加してください */}
-      <Card title="ReactとVueの違い。どっちを使うべき？">
+      <Card
+        title={
+          <>
+            ReactとVueの違い。
+            <br />
+            どっちを使うべき？
+          </>
+        }
+      >
         この記事では、ReactとVueの違いについて解説します。
       </Card>
     </div>
